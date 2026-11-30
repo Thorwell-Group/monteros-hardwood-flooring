@@ -4537,6 +4537,101 @@ If your LVP is gapping, lifting or damaged, or you are weighing a new floor, we 
       { q: 'Do rubber-backed rugs damage vinyl plank flooring?', a: 'They can. Rubber and latex backings often react with vinyl and leave a yellow or brown stain that does not come out. Use rugs and mats labeled safe for vinyl floors, or a vinyl-safe rug pad.' },
     ],
   },
+  {
+    slug: 'how-to-clean-laminate-floors',
+    title: 'How to Clean Laminate Floors Without Swelling the Seams',
+    metaTitle: 'How to Clean Laminate Floors (Without Water Damage)',
+    metaDesc: 'How to clean laminate floors safely: dry first, then a barely damp mop or spray-and-wipe. Which cleaners are safe, why steam mops, wet mopping, wax and oil soap cause damage, and how to keep laminate looking new.',
+    excerpt: 'Laminate looks like wood and wears like a champ, but its core is pressed fiberboard, and too much water is what ruins it. Here is the cleaning routine that keeps laminate looking new and the habits that quietly swell the seams.',
+    date: '2026-11-30',
+    category: 'maintenance',
+    image: '/images/laminate-living-space.webp',
+    alt: 'Clean wood-look laminate flooring in a bright living room',
+    readMins: 5,
+    body: `**Short answer:** get the grit off first with a soft broom, a dry microfiber mop or a vacuum with the beater bar off. Then clean with a mop that is barely damp, or mist a laminate cleaner onto the floor and wipe it right away. Never let water sit. Skip steam mops, soaking wet mops, wax, oil soap and abrasive pads.
+
+Laminate is one of the most scratch-resistant floors you can buy. The top is a hard, clear wear layer over a printed wood image. Under that is the part that matters for cleaning: a **core of high-density fiberboard (HDF)**, which is wood fibers pressed together. Fiberboard and standing water do not mix. When water works into the seams, the edges swell, and swollen laminate does not shrink back.
+
+That is the key difference from luxury vinyl plank. LVP has a plastic core that shrugs off water. If you have both floors in your home, see our [LVP cleaning guide](/blog/how-to-clean-luxury-vinyl-plank-floors/) for the vinyl side. Many of the habits are the same, but laminate needs less water.
+
+## The everyday routine
+
+- **Dry clean a few times a week.** Grit is what dulls and scratches the wear layer. A dry microfiber mop picks up fine dust better than a broom. If you vacuum, use the hard-floor setting and turn the spinning brush roll off.
+- **Damp clean as needed, usually weekly.** Wring a microfiber mop until it feels nearly dry to the touch. Or use a spray mop: mist a small area, wipe it, move on. The floor should be dry within a minute or two.
+- **Wipe spills right away.** Water, pet bowls, ice from the freezer, a dripping umbrella. A few minutes on the surface is fine. An hour sitting in a seam is not.
+- **Work with the planks, not across them.** Mopping in the direction the planks run picks up dirt in the bevels and leaves fewer streaks.
+
+If you use a cleaner, choose one made for laminate, or one your floor's manufacturer approves. Plain warm water handles most everyday dirt.
+
+## What not to use on laminate
+
+| Avoid | Why |
+|---|---|
+| Soaking wet mops and buckets of water | Water runs into the joints and swells the fiberboard edges. This is the most common cause of laminate damage we see. |
+| Steam mops | Steam is hot moisture, pushed into exactly the seams you are trying to keep dry. Most laminate warranties exclude it. |
+| Wax, polish and "mop and shine" | Laminate does not need a coating. These build up into a cloudy, sticky film that is hard to remove. |
+| Oil soap and wood floor cleaners | Made for wood finishes. They leave residue that looks greasy and attracts dirt. |
+| Abrasive pads, steel wool, scouring powder | They scratch the wear layer, and laminate cannot be sanded or refinished. |
+| Bleach and harsh solvents | They can dull the surface or damage the edges. Use only what the manufacturer allows. |
+
+## "Water-resistant" laminate still needs care
+
+Many newer laminate lines are sold as water-resistant, with sealed edges and tighter joints. They handle a spill much better than older laminate. But water-resistant is not the same as a floor you can flood. Standing water, a leaking dishwasher or a pet accident left overnight can still get through. Our [water-resistant laminate guide](/flooring/water-resistant-laminate/) explains what those ratings cover, and our post on [what "waterproof" means on a flooring label](/blog/waterproof-flooring-southern-california/) covers the fine print.
+
+## Streaks, haze and spots
+
+- **Streaky or cloudy floor:** usually too much cleaner or a product with wax in it. Mop with plain warm water and a clean, nearly dry microfiber pad, then buff dry with a towel.
+- **Shoe scuffs:** a dry microfiber cloth or a tennis ball often lifts them.
+- **Ink, marker, nail polish:** many manufacturers allow a little isopropyl (rubbing) alcohol or acetone on a soft cloth for these. Test in a closet first, and wipe the spot with water afterward.
+- **Gum and candle wax:** harden it with an ice cube in a plastic bag, then ease it off with a plastic scraper.
+- **Sticky residue or grease:** a small amount of laminate cleaner on a cloth, then a damp wipe and a dry towel.
+
+## Protect the wear layer
+
+- **Mats at every exterior door.** Most grit comes in on shoes. During Santa Ana wind weeks and fire season, fine dust and ash get tracked in fast.
+- **Felt pads on chairs and table legs.** Check them a few times a year and replace any that are worn or packed with grit.
+- **Lift furniture. Do not drag it.** Appliances and heavy pieces go on sliders or hardboard.
+- **Rolling chairs** need a chair mat or soft casters made for hard floors.
+- **Pet nails trimmed.** Higher-AC-rated laminate holds up better in busy homes. Our [AC rating guide](/flooring/ac-rated-laminate/) explains AC3 vs AC4 vs AC5.
+- **Rug pads that are safe for hard floors.** Some rubber backings can stick to or discolor a finish. See our [rug pad guide](/blog/area-rugs-and-rug-pads-on-hardwood-floors/).
+
+## Kitchens, bathrooms and entries
+
+Laminate in a kitchen is fine with good habits: a washable runner in front of the sink and dishwasher, and a quick look under the sink now and then for slow leaks. Laminate is usually a poor fit for full bathrooms and laundry rooms, where water ends up on the floor every day. If water is a constant in a room, LVP or tile is the better choice. Our [LVP vs laminate comparison](/blog/luxury-vinyl-plank-vs-laminate-inland-empire/) goes through where each one belongs.
+
+## When cleaning will not fix it
+
+- **Edges that look puffy or raised** mean water already got into the core. Cleaning will not flatten them. The planks have to be replaced, and the water source found first.
+- **Gaps, peaking or a floor that clicks underfoot** come from the install or the subfloor, not dirt.
+- **Deep scratches and chips** can often be filled with a color-matched repair compound, or the plank can be swapped.
+
+Our [laminate floor repair guide](/blog/laminate-floor-repair-swelling-chips-gaps/) covers each of these problems and what it takes to fix it.
+
+## A simple laminate care checklist
+
+- Dry mop or vacuum (brush roll off) a few times a week.
+- Damp clean with a nearly dry mop or spray-and-wipe. Never wet mop.
+- Wipe spills right away.
+- No steam, wax, oil soap or abrasive pads.
+- Felt pads, sliders and door mats.
+- Watch under sinks, dishwashers and fridges for leaks.
+
+If your laminate has swollen edges, gaps or worn spots, or you are thinking about replacing it, we can take a look. [Book a free estimate](/free-estimate/) or call **(909) 279-8225**.`,
+    internalLinks: [
+      { href: '/services/laminate-flooring/', text: 'Laminate flooring installation' },
+      { href: '/services/floor-repair/', text: 'Floor repair services' },
+      { href: '/flooring/water-resistant-laminate/', text: 'Water-resistant laminate guide' },
+      { href: '/blog/laminate-floor-repair-swelling-chips-gaps/', text: 'Laminate floor repair' },
+      { href: '/free-estimate/', text: 'Book a free estimate' },
+    ],
+    faqs: [
+      { q: 'What is the best way to clean laminate floors?', a: 'Remove grit first with a dry microfiber mop, a soft broom or a vacuum with the brush roll off. Then clean with a microfiber mop wrung out until it is nearly dry, or mist a laminate cleaner onto a small area and wipe it right away. The floor should dry within a minute or two.' },
+      { q: 'Can you wet mop laminate floors?', a: 'No. Most laminate has a fiberboard core, and water that sits on the floor works into the seams and swells the plank edges. Swollen laminate does not go back to flat. Use a barely damp mop or a spray-and-wipe method instead.' },
+      { q: 'Can you use a steam mop on laminate?', a: 'It is not recommended. Steam pushes hot moisture into the joints, which can swell the core and weaken the click locks. Most laminate manufacturers exclude steam cleaning from their warranty.' },
+      { q: 'Why does my laminate floor look streaky or cloudy?', a: 'Usually from too much cleaner, a product with wax or polish in it, or an oil soap that leaves a film. Mop with plain warm water and a clean, nearly dry microfiber pad, then buff dry with a towel.' },
+      { q: 'Is vinegar safe for laminate floors?', a: 'Some manufacturers allow a weak, diluted vinegar solution and others do not, so check the care instructions for your floor. A cleaner made for laminate is the safer everyday choice, and whatever you use, keep the mop nearly dry.' },
+    ],
+  },
 ];
 
 export const blogBySlug = Object.fromEntries(blogPosts.map((p) => [p.slug, p]));

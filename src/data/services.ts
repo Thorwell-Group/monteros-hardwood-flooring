@@ -273,6 +273,7 @@ export const services: Service[] = [
       'luxury-vinyl-plank-vs-laminate-inland-empire',
       'how-much-flooring-do-i-need',
       'laminate-floor-repair-swelling-chips-gaps',
+      'how-to-clean-laminate-floors',
     ],
     relatedGuides: [
       { slug: 'ac-rated-laminate', label: 'AC ratings explained (AC4 vs AC5)' },

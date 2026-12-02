@@ -211,6 +211,7 @@ export const services: Service[] = [
       'replacing-tile-with-hardwood-or-lvp',
       'floor-transitions-between-rooms',
       'how-to-clean-luxury-vinyl-plank-floors',
+      'flooring-underlayment-guide',
     ],
     relatedGuides: [
       { slug: 'waterproof-luxury-vinyl-plank', label: 'What makes LVP waterproof' },
@@ -274,6 +275,7 @@ export const services: Service[] = [
       'how-much-flooring-do-i-need',
       'laminate-floor-repair-swelling-chips-gaps',
       'how-to-clean-laminate-floors',
+      'flooring-underlayment-guide',
     ],
     relatedGuides: [
       { slug: 'ac-rated-laminate', label: 'AC ratings explained (AC4 vs AC5)' },

@@ -4632,6 +4632,109 @@ If your laminate has swollen edges, gaps or worn spots, or you are thinking abou
       { q: 'Is vinegar safe for laminate floors?', a: 'Some manufacturers allow a weak, diluted vinegar solution and others do not, so check the care instructions for your floor. A cleaner made for laminate is the safer everyday choice, and whatever you use, keep the mop nearly dry.' },
     ],
   },
+  {
+    slug: 'flooring-underlayment-guide',
+    title: 'Flooring Underlayment: What Goes Under LVP, Laminate and Hardwood',
+    metaTitle: 'Flooring Underlayment Guide: LVP, Laminate & Hardwood',
+    metaDesc: 'What underlayment your new floor needs: attached pads, foam, cork and felt, vapor barriers on a slab, sound upstairs, and when a second pad backfires.',
+    excerpt: 'Underlayment is one line on a flooring quote, and the right answer changes with the floor, the subfloor and the room. Here is what goes under each type, and why more padding is not always better.',
+    date: '2026-12-02',
+    category: 'comparison',
+    image: '/images/laminate-installation.webp',
+    alt: 'Laminate planks being installed over gray underlayment',
+    readMins: 6,
+    body: `**Short answer:** floating floors need a thin, firm cushion made for that floor. Many LVP planks and some laminates come with it already attached, and those usually should not get a second one. On a concrete slab, the bigger question is moisture, and that may call for a vapor barrier. Glue-down floors normally have no pad at all, and nail-down hardwood goes over a thin paper or felt layer. Always follow the installation instructions for the exact product, because the wrong layer can void the warranty.
+
+## What underlayment does
+
+People use one word for several different jobs:
+
+- **Cushion and support.** It takes up tiny irregularities and supports the click joints of a floating floor.
+- **Sound.** It softens the hollow click underfoot, and upstairs it reduces the noise that reaches the room below.
+- **Moisture.** Some products include a film that slows water vapor rising from a slab. Many do not.
+- **A slip layer.** It lets a floating floor move a little as it expands and contracts.
+
+One thing it does not do is **flatten a subfloor**. Padding over a dip leaves a soft spot that flexes with every step. High spots have to be ground or sanded down and low spots filled first. Most floating floors call for a subfloor flat to within about 3/16 of an inch over ten feet, and some products are stricter.
+
+## What each floor needs
+
+| Floor | Typical underlayment | Watch out for |
+|---|---|---|
+| Click-lock LVP with attached pad | Usually none. On a slab, some brands call for a thin vapor film. | A second pad, unless the manufacturer allows it |
+| Click-lock LVP with no pad | A thin, dense pad rated for vinyl plank | Thick, soft foam made for laminate |
+| Glue-down LVP | None. It bonds to a smooth subfloor. | Ridges and debris, which show through |
+| Laminate with no pad | Foam, felt or cork made for laminate | Going without, which sounds hollow |
+| Laminate with attached pad | No second pad. On a slab, a vapor film where the manufacturer calls for one. | Paying for padding twice |
+| Engineered hardwood, floating | The pad its manufacturer specifies, often with a vapor retarder on a slab | Soft pads that let the joints move |
+| Engineered hardwood, glued | Adhesive, with moisture control where the slab test calls for it | Adhesive that is not rated for the slab reading |
+| Solid hardwood, nailed | Asphalt-saturated felt or a similar wood floor underlayment paper | Foam or cushioned pads under nailed boards |
+
+## The common types
+
+**Foam.** The standard choice under laminate. It is light and inexpensive, and some versions have a vapor film bonded to one side. Density matters more than thickness.
+
+**Felt and rubber.** Heavier and denser, which helps with sound. Rubber can stain vinyl, so it only goes under LVP when both manufacturers approve it.
+
+**Cork.** Firm and good at softening sound, and it is often the pad attached to better LVP. Cork is not a vapor barrier, so a slab may still need a separate film.
+
+**Felt paper.** Goes under nail-down hardwood over a wood subfloor. It slows moisture from below and cuts down on rubbing between the boards and the subfloor. It adds no cushion, and it should not.
+
+## Thicker is not better
+
+Plush sounds like an upgrade, but click joints are thin. On a soft pad, the planks bend at the joint every time someone walks across. Over time the locks can loosen, gap or snap. Vinyl plank is the most sensitive, which is why LVP underlayment is often only 1 to 2 millimeters thick.
+
+It is also why an LVP plank with an attached pad should not go over a second pad, or over carpet padding. If the label says "pad attached," check the instructions before anyone adds a layer. Our [LVP installation guide](/blog/lvp-installation-inland-empire-what-good-looks-like/) covers the other details that keep the joints tight.
+
+## Slab homes: test first, then choose
+
+Most homes around San Bernardino, Fontana, Rancho Cucamonga and Corona sit on concrete slabs. Concrete passes moisture vapor upward even when it looks dry, so we take a moisture reading before we pick the layer that goes on top.
+
+A vapor barrier and an underlayment are not the same thing. The barrier is often a 6 mil polyethylene sheet with overlapped, taped seams, or a film built into the pad. It matters most under wood-based floors: laminate cores swell and hardwood moves when vapor reaches them. Waterproof LVP does not swell, but trapped moisture can still cause odor or mold underneath, so follow the product instructions there too. Our post on [hardwood over a concrete slab](/blog/hardwood-floors-on-concrete-slab/) explains the testing.
+
+Two films are not automatically safer than one. Some systems warn against trapping moisture between layers.
+
+## Raised foundations and wood subfloors
+
+Older homes in Redlands, Riverside and parts of San Bernardino often have wood subfloors over a crawlspace. Plastic sheeting on a wood subfloor can trap moisture against the wood, so a breathable layer is the usual choice unless the manufacturer says otherwise. Moisture problems are handled below, with ground cover and ventilation in the crawlspace.
+
+It is also the time to screw down loose panels. New underlayment will not quiet a [squeaky subfloor](/blog/how-to-fix-squeaky-hardwood-floors/).
+
+## Upstairs rooms, condos and noise
+
+Two ratings show up on packaging. **IIC** describes impact sound, such as footsteps. **STC** describes airborne sound, such as voices. Higher is better for both, but the number comes from a lab test of a whole floor and ceiling assembly. A rating measured over a thick slab with a hung ceiling will not repeat itself over wood joists.
+
+If you live in a condo or a townhome with shared floors, get the HOA's sound requirement in writing before you order. Many specify a minimum rating and want the product data sheet.
+
+## Can you reuse the old underlayment?
+
+Usually not. Old foam is crushed where people walked, torn at the seams and often not matched to the new floor. Carpet pad always comes out. If the house was built before about 1980 and there is old vinyl tile or black adhesive under there, have it tested for asbestos before anyone disturbs it. Our [tile replacement post](/blog/replacing-tile-with-hardwood-or-lvp/) explains why.
+
+## What to ask when you compare quotes
+
+- Is a pad attached to this plank, or is underlayment a separate line?
+- Which underlayment is it, and does the flooring manufacturer approve it?
+- Will you take a moisture reading, and is a vapor barrier included if it is needed?
+- What subfloor flattening is included before it goes down?
+- For upstairs or a condo, what are the IIC and STC ratings, and on what assembly?
+
+Height matters too. A thicker build-up can affect door clearance and the [transitions between rooms](/blog/floor-transitions-between-rooms/).
+
+Not sure what is under your floor now, or what your new one needs? We check the subfloor and walk you through it at the estimate. [Book a free estimate](/free-estimate/) or call **(909) 279-8225**.`,
+    internalLinks: [
+      { href: '/services/luxury-vinyl-plank/', text: 'Luxury vinyl plank installation' },
+      { href: '/services/laminate-flooring/', text: 'Laminate flooring installation' },
+      { href: '/services/hardwood-flooring-installation/', text: 'Hardwood flooring installation' },
+      { href: '/blog/laminate-flooring-installation-inland-empire/', text: 'What separates a good laminate install' },
+      { href: '/free-estimate/', text: 'Book a free estimate' },
+    ],
+    faqs: [
+      { q: 'Do I need underlayment under vinyl plank flooring?', a: 'It depends on the plank. Many click-lock vinyl planks have a pad attached and usually need nothing else, though some brands call for a vapor film on a slab. Planks without a pad generally go over a thin, dense underlayment rated for vinyl. Glue-down vinyl goes directly on a smooth, prepared subfloor.' },
+      { q: 'Can you put underlayment under LVP that already has a pad attached?', a: 'Usually not, unless the manufacturer allows it. Two pads make the floor too soft, so the click joints flex and can loosen or break, and it may void the warranty.' },
+      { q: 'Is underlayment the same as a vapor barrier?', a: 'No. Underlayment cushions and quiets the floor, while a vapor barrier slows moisture coming up from the subfloor. Some products combine both, but plain foam and cork do not block vapor. On a concrete slab, a moisture reading and the product instructions decide what is needed.' },
+      { q: 'What underlayment goes under hardwood floors?', a: 'Nail-down hardwood over a wood subfloor usually goes over asphalt-saturated felt or a similar wood floor paper. Floating engineered hardwood uses the pad its manufacturer specifies. Glued engineered hardwood is set in adhesive, with moisture control added if the slab test calls for it.' },
+      { q: 'Does thicker underlayment make a floor better?', a: 'Not usually. A pad that is too thick or soft lets floating planks bend at the joints, which can cause gaps and broken locks. Density and compatibility with your floor matter more than thickness, and no underlayment replaces flattening the subfloor.' },
+    ],
+  },
 ];
 
 export const blogBySlug = Object.fromEntries(blogPosts.map((p) => [p.slug, p]));

@@ -4735,6 +4735,101 @@ Not sure what is under your floor now, or what your new one needs? We check the 
       { q: 'Does thicker underlayment make a floor better?', a: 'Not usually. A pad that is too thick or soft lets floating planks bend at the joints, which can cause gaps and broken locks. Density and compatibility with your floor matter more than thickness, and no underlayment replaces flattening the subfloor.' },
     ],
   },
+  {
+    slug: 'how-to-clean-hardwood-floors',
+    title: 'How to Clean Hardwood Floors Without Dulling the Finish',
+    metaTitle: 'How to Clean Hardwood Floors the Right Way',
+    metaDesc: 'How to clean hardwood floors: the weekly routine, which cleaners are safe for polyurethane, oiled and waxed finishes, why steam mops, vinegar and oil soap cause trouble, and how to fix a dull or cloudy floor.',
+    excerpt: 'Hardwood does not need much cleaning, but it needs the right kind. Here is the routine that keeps the finish looking good, and the common products that leave it cloudy, sticky or worn.',
+    date: '2026-12-04',
+    category: 'maintenance',
+    image: '/images/hardwood-refinished-oak-floor.webp',
+    alt: 'Clean, freshly finished oak hardwood floor',
+    readMins: 6,
+    body: `**Short answer:** get the grit off first with a soft broom, a dry microfiber mop or a vacuum with the beater bar turned off. Then damp mop with a cleaner made for your type of wood floor finish, on a mop wrung out until it is barely damp. Skip steam mops, wet mopping, oil soaps, vinegar mixes and "mop and shine" products. Most worn hardwood we see was not neglected. It was cleaned with the wrong thing.
+
+You are not really cleaning the wood. You are cleaning the **finish** on top of it, which is usually a few thin coats of polyurethane. As long as that layer is intact, the wood underneath stays protected. Once it wears through, the wood starts to gray, stain and take on water, and the fix is a recoat or a refinish.
+
+## First, know what finish you have
+
+The right cleaner depends on the finish, not the species.
+
+- **Polyurethane (surface finish).** Most floors installed or refinished in the last 40 years, and nearly all prefinished boards. It sits on top of the wood like a clear film. Water beads up on it.
+- **Penetrating oil or hardwax oil.** Common on some European oak and wide plank floors. The finish soaks into the wood, so the surface looks and feels more like natural wood. It needs its own soap and occasional re-oiling.
+- **Paste wax.** Mostly in older homes, including some original floors in Redlands and Riverside. A fingernail or coin scraped in a hidden spot leaves a smudge, and water left for a few minutes can turn the spot white.
+
+If you are not sure, check the paperwork from the install or ask whoever last refinished the floor. Our post on [water-based vs oil-based polyurethane](/blog/water-based-vs-oil-based-polyurethane-floors/) explains the most common finishes.
+
+## The weekly routine
+
+1. **Dry clean first, every time.** Sand and grit act like sandpaper under shoes and chair legs. Use a soft broom, a dry microfiber pad or a vacuum with a hard floor setting. A spinning beater bar can scratch the finish.
+2. **Damp mop once a week or so** in busy rooms, less in bedrooms. Use a cleaner made for your finish and a flat microfiber mop.
+3. **Spray the pad or the floor lightly.** Not a bucket. The mop should leave a film of moisture that dries in a minute or two.
+4. **Work with the grain** and change or rinse the pad when it gets dirty, so you are not spreading grit around.
+5. **Wipe spills right away.** Polyurethane resists water for a while, but water left sitting finds its way into the seams between boards.
+
+## What to use, and what to avoid
+
+| Product | Safe on polyurethane? | Why |
+|---|---|---|
+| Cleaner made for finished wood floors | Yes | Designed to lift dirt without leaving a film |
+| Plain water on a barely damp mop | Yes, for light cleaning | Will not leave residue |
+| Steam mop | No | Heat and moisture work into the seams and can cloud the finish |
+| Wet mop and bucket | No | Water pools at the edges of boards and causes cupping |
+| Oil soap | No | Leaves a film that dulls the floor and can interfere with a future recoat |
+| Vinegar and water | Not recommended | Acidic, and repeated use can dull the finish over time |
+| "Mop and shine" or polish products | No | Builds up into a cloudy, sticky layer |
+| Ammonia, bleach or all-purpose cleaners | No | Too harsh for the finish |
+| Furniture spray | No | Makes the floor slippery and leaves residue |
+
+Oiled floors are different. They usually call for a soap made for that oil system, and a cleaner made for polyurethane may not suit them. Waxed floors should be kept as dry as possible and get a fresh coat of wax every so often. In both cases, follow the maker's care instructions.
+
+## Why the floor looks cloudy or streaky
+
+The usual cause is **residue**, not wear. Too much cleaner, polish products and oil soaps all leave a layer that holds onto dirt and footprints.
+
+To check, mop a small area with a clean pad and plain warm water, then buff it dry. If it looks better, residue was the problem. Heavy polish buildup may need a remover recommended by the finish manufacturer. If the dull areas follow your walking paths and the wood looks gray or bare, the finish itself is worn, and cleaning will not bring it back.
+
+## Spots, scuffs and sticky messes
+
+- **Scuff marks:** rub lightly with a tennis ball or a dry microfiber cloth.
+- **Sticky spills:** a cloth dampened with your floor cleaner, then dry the spot.
+- **Wax or gum:** harden it with an ice cube in a bag, then gently lift it with a plastic scraper.
+- **Dark stains:** these are usually in the wood, not on the finish. Pet accidents are the most common, and our post on [pet urine stains](/blog/pet-urine-stains-hardwood-floors/) explains what sanding can and cannot fix.
+
+## Inland Empire grit and dry air
+
+Dust and fine sand blow in with the dry season and Santa Ana winds, and they get tracked across the floor. A mat outside and inside each exterior door catches a lot of it, and so does a no-shoes habit. Choose rugs and mats with backings made for hardwood floors, and see our guide to [rug pads on hardwood](/blog/area-rugs-and-rug-pads-on-hardwood-floors/).
+
+Dry indoor air also makes boards shrink, which opens small gaps between them. Do not wet mop to "fix" that. Steady indoor humidity, ideally somewhere around 35 to 55 percent, does more. Our [desert hardwood care guide](/blog/how-to-care-for-hardwood-floors-in-the-desert/) covers the climate side.
+
+## Protecting the finish between cleanings
+
+- Felt pads under chairs and tables, replaced when they wear thin or pick up grit.
+- Wide, soft protectors under heavy furniture, and lift it to move it instead of dragging.
+- Pet nails trimmed.
+- Window coverings or rugs in rooms with strong afternoon sun.
+
+## When cleaning is not enough
+
+If the floor is clean but still looks dull, or there are fine scratches in the walking paths, a [screen and recoat](/blog/screen-and-recoat-vs-full-refinish/) adds a fresh coat of finish without sanding into the wood. It is quicker and much cheaper than a full refinish, and it works best before the finish wears through. Gray, bare or stained wood usually needs a full sand and refinish.
+
+Not sure whether your floor needs a deep clean, a recoat or more? We can look at it in person. [Book a free estimate](/free-estimate/) or call **(909) 279-8225**.`,
+    internalLinks: [
+      { href: '/services/hardwood-floor-refinishing/', text: 'Hardwood floor refinishing' },
+      { href: '/flooring/screen-and-recoat/', text: 'Screen and recoat explained' },
+      { href: '/flooring/scratch-and-gouge-repair/', text: 'Scratch and gouge repair' },
+      { href: '/blog/how-to-care-for-hardwood-floors-in-the-desert/', text: 'Caring for hardwood in a dry climate' },
+      { href: '/free-estimate/', text: 'Book a free estimate' },
+    ],
+    faqs: [
+      { q: 'What is the best way to clean hardwood floors?', a: 'Remove grit first with a soft broom, a dry microfiber mop or a vacuum with the beater bar off. Then damp mop with a cleaner made for your type of wood floor finish, using a flat microfiber mop that is barely damp. Wipe up spills right away and never leave water standing on the floor.' },
+      { q: 'Can you use a steam mop on hardwood floors?', a: 'It is not recommended. Steam forces heat and moisture into the seams between boards, which can cloud the finish and cause the wood to swell or cup. Most wood flooring and finish manufacturers advise against steam cleaning.' },
+      { q: 'Is vinegar safe for cleaning hardwood floors?', a: 'It is not recommended for regular use. Vinegar is acidic, and repeated use can dull a polyurethane finish over time. A cleaner made for finished wood floors is the safer choice.' },
+      { q: 'Why do my hardwood floors look cloudy after mopping?', a: 'Usually it is residue from too much cleaner, oil soap or a polish product. Mop a small area with plain warm water and a clean microfiber pad, then buff it dry. If it looks clearer, residue is the cause. If the dull areas follow walking paths and the wood looks gray, the finish is worn and may need a recoat.' },
+      { q: 'How often should hardwood floors be cleaned?', a: 'Sweep or dry mop busy areas every day or two, since grit is what scratches the finish. Damp mop about once a week in kitchens and entries, and less often in bedrooms and low-traffic rooms.' },
+    ],
+  },
 ];
 
 export const blogBySlug = Object.fromEntries(blogPosts.map((p) => [p.slug, p]));

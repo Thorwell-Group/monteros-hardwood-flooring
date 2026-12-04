@@ -152,6 +152,7 @@ export const services: Service[] = [
       'water-based-vs-oil-based-polyurethane-floors',
       'staying-home-during-floor-refinishing-or-installation',
       'refinishing-hardwood-stairs',
+      'how-to-clean-hardwood-floors',
     ],
     relatedGuides: [
       { slug: 'sand-and-stain', label: 'Full sand, stain & seal process' },
